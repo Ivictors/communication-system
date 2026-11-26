@@ -86,3 +86,16 @@ JSON
     "phoneNumber": "numero verificado",
     "message": "Teste de integração concluído com sucesso!"
 }
+
+## Padrão de documentação e configuração
+
+Este repositório existe para integrar comunicação por SMS a uma aplicação Java. O README acima apresenta o escopo, a arquitetura e as tecnologias específicas do projeto; esta seção padroniza o ponto de entrada para quem deseja reproduzi-lo localmente.
+
+### Clonar e configurar
+
+~~~powershell
+git clone https://github.com/Ivictors/communication-system.git
+cd communication-system
+~~~
+
+Consulte os pré-requisitos e comandos de execução descritos neste README antes de iniciar. Use variáveis de ambiente, arquivos locais ignorados pelo Git e serviços de desenvolvimento para credenciais; não substitua placeholders por segredos no README e não versione chaves, tokens ou senhas.
